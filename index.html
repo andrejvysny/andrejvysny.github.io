@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrej Vysny – Projects</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 20px 40px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 8px;
+      color: #8b949e;
+      font-size: 1rem;
+    }
+
+    .repos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 960px;
+    }
+
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .card:hover {
+      border-color: #58a6ff;
+      box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.1);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card-header svg {
+      flex-shrink: 0;
+      color: #8b949e;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #58a6ff;
+    }
+
+    .card-description {
+      font-size: 0.875rem;
+      color: #8b949e;
+      line-height: 1.5;
+      flex: 1;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: #8b949e;
+      align-items: center;
+    }
+
+    .lang-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .lang-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .topic {
+      background: rgba(56, 139, 253, 0.1);
+      color: #58a6ff;
+      border: 1px solid rgba(56, 139, 253, 0.4);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 0.75rem;
+    }
+
+    footer {
+      margin-top: 48px;
+      color: #484f58;
+      font-size: 0.8rem;
+    }
+
+    footer a {
+      color: #8b949e;
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Andrej Vysny</h1>
+    <p>Open-source projects</p>
+  </header>
+
+  <section class="repos" aria-label="Public repositories">
+
+    <a class="card" href="https://github.com/andrejvysny/spendly" target="_blank" rel="noopener noreferrer">
+      <div class="card-header">
+        <!-- repo icon -->
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
+        </svg>
+        <span class="card-title">spendly</span>
+      </div>
+      <p class="card-description">Open-source personal finance tracker — manage finances, analyze spending patterns, and maintain budgets. Integrates with GoCardless for bank account imports.</p>
+      <div class="topics">
+        <span class="topic">laravel</span>
+        <span class="topic">react</span>
+        <span class="topic">finance</span>
+        <span class="topic">open-source</span>
+      </div>
+      <div class="card-meta">
+        <span class="lang-item"><span class="lang-dot" style="background:#4f5d95;"></span>PHP</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://github.com/andrejvysny/OneCAD" target="_blank" rel="noopener noreferrer">
+      <div class="card-header">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
+        </svg>
+        <span class="card-title">OneCAD</span>
+      </div>
+      <p class="card-description">Simple CAD software for beginners and hobbyists — 3D modelling on the desktop without the complexity of professional tools.</p>
+      <div class="topics">
+        <span class="topic">cad</span>
+        <span class="topic">3d</span>
+        <span class="topic">c++</span>
+        <span class="topic">desktop</span>
+      </div>
+      <div class="card-meta">
+        <span class="lang-item"><span class="lang-dot" style="background:#f34b7d;"></span>C++</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://github.com/andrejvysny/OpenPCB" target="_blank" rel="noopener noreferrer">
+      <div class="card-header">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
+        </svg>
+        <span class="card-title">OpenPCB</span>
+      </div>
+      <p class="card-description">Simple software for designing PCBs — an accessible, open-source tool for printed circuit board layout.</p>
+      <div class="card-meta">
+        <span class="lang-item"><span class="lang-dot" style="background:#3178c6;"></span>TypeScript</span>
+      </div>
+    </a>
+
+  </section>
+
+  <footer>
+    <a href="https://github.com/andrejvysny" target="_blank" rel="noopener noreferrer">github.com/andrejvysny</a>
+  </footer>
+
+</body>
+</html>
