@@ -3,149 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Andrej Vysny – software developer and photographer. A quick landing page for projects and ways to reach out.">
-  <title>Andrej Vysny | Projects & Experiments</title>
+  <meta name="description" content="Andrej Vyšný — software developer. Selected projects deployed to GitHub Pages.">
+  <title>Andrej Vyšný — Projects</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="backdrop"></div>
-  <div class="page">
-    <header class="hero">
-      <p class="eyebrow">software · systems · devops</p>
-      <h1>Andrej Vysny</h1>
-      <p class="lede">
-        I build reliable backends, pipelines, and tools. Here is a compact hub for the projects and experiments I am
-        currently shaping.
-      </p>
-      <div class="cta-row">
-        <a class="btn primary" href="#projects">View projects</a>
-        <a class="btn ghost" href="mailto:andrej@andrejvysny.sk">Email me</a>
-      </div>
-      <div class="meta">
-        <span>Based in Slovakia</span>
-        <span class="dot">•</span>
-        <span>Open to collaborations</span>
-      </div>
+  <div class="wrap">
+    <header class="masthead">
+      <h1>Andrej Vyšný</h1>
+      <p class="tagline">Software developer — backends, tooling &amp; systems.</p>
+      <nav class="links" aria-label="Profile links">
+        <a href="https://github.com/andrejvysny">GitHub</a>
+        <a href="https://www.linkedin.com/in/andrejvysny/">LinkedIn</a>
+        <a href="mailto:vysnyandrej@gmail.com">Email</a>
+        <a href="https://www.andrejvysny.sk/">andrejvysny.sk</a>
+      </nav>
     </header>
 
     <main>
-      <section class="panel" id="projects">
-        <div class="panel-head">
-          <div>
-            <p class="eyebrow">Selected work</p>
-            <h2>Projects in motion</h2>
-            <p class="hint">Small, focused builds that keep me exploring new stacks and patterns.</p>
-          </div>
-          <div class="status-pill">Always iterating</div>
+      <section aria-labelledby="projects-title">
+        <div class="section-head">
+          <h2 id="projects-title">Projects on GitHub Pages</h2>
+          <p class="section-intro">Things I've built and deployed. Open a preview to try the live app.</p>
         </div>
 
-        <div class="cards">
-          <article class="card">
-            <div class="card-top">
-              <span class="badge">Pipeline</span>
-              <span class="muted">PHP · GitHub Actions · Azure</span>
+        <ul class="cards">
+          <li class="card">
+            <a class="shot" href="https://andrejvysny.github.io/track-plan/">
+              <img src="assets/previews/track-plan.jpg" width="1200" height="750"
+                   alt="Screenshot of Track Planner" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>Track Planner</h3>
+              <p>Browser-based H0 model-railway track planner with predefined component libraries.</p>
+              <p class="card-links">
+                <a href="https://andrejvysny.github.io/track-plan/">Live&nbsp;↗</a>
+                <a href="https://github.com/andrejvysny/track-plan">Source&nbsp;↗</a>
+              </p>
             </div>
-            <h3>Build & deploy backbone</h3>
-            <p>
-              CI/CD templates that lint, test, and promote services with zero-downtime rollouts. Includes
-              reusable GitHub Actions and IaC guardrails.
-            </p>
-            <div class="card-meta">
-              <a href="https://github.com/andrejvysny" target="_blank" rel="noreferrer">Source</a>
-              <span class="dot">•</span>
-              <span>In production</span>
-            </div>
-          </article>
+          </li>
 
-          <article class="card">
-            <div class="card-top">
-              <span class="badge accent">Edge</span>
-              <span class="muted">React · Redis · WebSocket</span>
+          <li class="card">
+            <a class="shot" href="https://andrejvysny.github.io/kitchen-planner/">
+              <img src="assets/previews/kitchen-planner.jpg" width="1200" height="750"
+                   alt="Screenshot of Kitchen Planner" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>Kitchen Planner</h3>
+              <p>In-browser 3D kitchen layout designer — parametric, à la IKEA Kitchen Planner (Vite&nbsp;+&nbsp;Three.js).</p>
+              <p class="card-links">
+                <a href="https://andrejvysny.github.io/kitchen-planner/">Live&nbsp;↗</a>
+                <a href="https://github.com/andrejvysny/kitchen-planner">Source&nbsp;↗</a>
+              </p>
             </div>
-            <h3>Telemetry wallboard</h3>
-            <p>
-              Real-time dashboard for fleet metrics with server-sent events and graceful offline fallbacks. Tuned for low
-              latency and simple on-call visibility.
-            </p>
-            <div class="card-meta">
-              <a href="https://github.com/andrejvysny" target="_blank" rel="noreferrer">Source</a>
-              <span class="dot">•</span>
-              <span>Alpha build</span>
-            </div>
-          </article>
+          </li>
 
-          <article class="card">
-            <div class="card-top">
-              <span class="badge">Robotics</span>
-              <span class="muted">ROS2 · C++ · Ubuntu</span>
+          <li class="card">
+            <a class="shot" href="https://andrejvysny.github.io/spendly-web/">
+              <img src="assets/previews/spendly-web.jpg" width="1200" height="750"
+                   alt="Screenshot of the Spendly landing page" loading="lazy">
+            </a>
+            <div class="card-body">
+              <h3>Spendly</h3>
+              <p>Landing page for Spendly, an open-source, self-hosted personal-finance tracker.</p>
+              <p class="card-links">
+                <a href="https://andrejvysny.github.io/spendly-web/">Live&nbsp;↗</a>
+                <a href="https://github.com/andrejvysny/spendly-web">Source&nbsp;↗</a>
+              </p>
             </div>
-            <h3>Autonomy sandbox</h3>
-            <p>
-              Lightweight ROS2 nodes for sensor fusion experiments and path planning. Emphasis on traceable logs and
-              reproducible runs.
-            </p>
-            <div class="card-meta">
-              <a href="https://github.com/andrejvysny" target="_blank" rel="noreferrer">Source</a>
-              <span class="dot">•</span>
-              <span>Ongoing</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="panel split">
-        <div>
-          <p class="eyebrow">Focus areas</p>
-          <h2>What I enjoy building</h2>
-          <ul class="pill-list">
-            <li>Resilient APIs & services</li>
-            <li>Developer tooling</li>
-            <li>Observability-first pipelines</li>
-            <li>Embedded & robotics experiments</li>
-            <li>Fast feedback CI</li>
-          </ul>
-        </div>
-        <div class="callout">
-          <p class="hint">Toolkit highlights</p>
-          <div class="stack">
-            <span>Symfony</span>
-            <span>React</span>
-            <span>Docker</span>
-            <span>GitHub Actions</span>
-            <span>Terraform</span>
-            <span>Azure</span>
-            <span>Redis</span>
-            <span>PostgreSQL</span>
-            <span>ROS2</span>
-          </div>
-          <p class="note">If something is unfamiliar, I learn it quickly and document as I go.</p>
-        </div>
-      </section>
-
-      <section class="panel connect" id="contact">
-        <div>
-          <p class="eyebrow">Reach out</p>
-          <h2>Let’s build something</h2>
-          <p class="hint">Collaborations, contract work, or just to share a tricky bug story.</p>
-        </div>
-        <div class="links">
-          <a href="mailto:andrej@andrejvysny.sk">andrej@andrejvysny.sk</a>
-          <a href="https://www.linkedin.com/in/andrejvysny/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/andrejvysny" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.andrejvysny.sk/" target="_blank" rel="noreferrer">andrejvysny.sk</a>
-        </div>
+          </li>
+        </ul>
       </section>
     </main>
 
     <footer class="footer">
-      <span>© <span id="year"></span> Andrej Vysny</span>
-      <span class="dot">•</span>
-      <span>Built for andrejvysny.github.io</span>
+      <span>© <span id="year"></span> Andrej Vyšný</span>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/andrejvysny/andrejvysny.github.io">Source of this page</a>
     </footer>
   </div>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
