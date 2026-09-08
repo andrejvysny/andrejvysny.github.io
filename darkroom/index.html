@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darkroom — RAW photo editor &amp; library for macOS</title>
+  <meta name="description" content="Darkroom is a fast, private RAW photo editor and library for macOS. Import, cull, organize and develop your camera's RAW files entirely offline — no account, no cloud, no subscription.">
+  <link rel="icon" href="../assets/darkroom/icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://andrejvysny.github.io/darkroom/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Darkroom — RAW photo editor &amp; library for macOS">
+  <meta property="og:description" content="Import, cull, organize and develop RAW photos entirely on your Mac. No account, no cloud, no subscription.">
+  <meta property="og:url" content="https://andrejvysny.github.io/darkroom/">
+  <meta property="og:image" content="https://andrejvysny.github.io/assets/darkroom/library.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="../assets/darkroom/icon.svg" width="26" height="26" alt="">
+        <span>Darkroom</span>
+      </a>
+      <nav aria-label="Page sections">
+        <a class="optional" href="#screenshots">Screenshots</a>
+        <a class="optional" href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/andrejvysny/darkroom">GitHub</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <img class="appicon" src="../assets/darkroom/icon.svg" width="104" height="104" alt="Darkroom app icon">
+      <h1>Your RAW photos, developed on your own Mac.</h1>
+      <p class="lede">
+        Darkroom imports, organizes and edits your camera's RAW files — fully offline.
+        No account, no cloud, no subscription. Your originals are never modified.
+      </p>
+      <ul class="pills">
+        <li>macOS 12+</li>
+        <li>Apple Silicon &amp; Intel</li>
+        <li>Non-destructive</li>
+        <li>On-device AI</li>
+        <li>MIT licensed</li>
+      </ul>
+
+      <div class="downloads" id="download-buttons">
+        <a class="btn btn-primary" id="dl-mac-arm"
+           href="https://github.com/andrejvysny/darkroom/releases/download/v0.1.2/Darkroom_0.1.2_aarch64.dmg">
+          <span>Download for Mac</span>
+          <span class="sub">Apple Silicon · .dmg</span>
+        </a>
+        <a class="btn" id="dl-mac-intel"
+           href="https://github.com/andrejvysny/darkroom/releases/download/v0.1.2/Darkroom_0.1.2_x64.dmg">
+          <span>Download for Mac</span>
+          <span class="sub">Intel · .dmg</span>
+        </a>
+        <a class="btn" id="dl-win"
+           href="https://github.com/andrejvysny/darkroom/releases/download/v0.1.2/Darkroom_0.1.2_x64-setup.exe">
+          <span>Download for Windows</span>
+          <span class="sub">x64 installer · unsigned</span>
+        </a>
+      </div>
+
+      <p class="release-meta">
+        <span id="release-version">Version 0.1.2</span><span id="release-date"> · released 6 Aug 2026</span> ·
+        <a href="https://github.com/andrejvysny/darkroom/releases/latest">Release notes &amp; all files</a>
+      </p>
+    </div>
+  </header>
+
+  <section id="screenshots">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <p class="section-intro">Library, develop and export — the whole workflow in one window.</p>
+
+      <ul class="shots">
+        <li>
+          <figure>
+            <img src="../assets/darkroom/library.jpg" width="1317" height="862" loading="lazy"
+                 alt="Darkroom library view: a grid of RAW thumbnails with catalog, folders, collections and keywords in the left sidebar, and rating, histogram and EXIF metadata on the right.">
+            <figcaption>Library — browse by date or folder, rate, flag, label and search a 2,000-photo catalog.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../assets/darkroom/develop.jpg" width="1038" height="678" loading="lazy"
+                 alt="Darkroom develop view showing presets, a live histogram, mask tools and white balance and light sliders around a RAW photo.">
+            <figcaption>Develop — real-time RAW pipeline with masks, white balance and light.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../assets/darkroom/tone-curve.jpg" width="1038" height="678" loading="lazy"
+                 alt="Darkroom tone curve panel with an RGB curve editor above the color mixer's hue, saturation and luminance sliders.">
+            <figcaption>Tone curve, color mixer and HSL — per-channel control.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../assets/darkroom/preset-bw.jpg" width="1038" height="678" loading="lazy"
+                 alt="Darkroom applying the built-in B&amp;W Contrast preset, showing the photo rendered in black and white.">
+            <figcaption>Built-in presets — one click, still fully non-destructive.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../assets/darkroom/crop.jpg" width="1038" height="678" loading="lazy"
+                 alt="Darkroom crop and straighten mode with a crop overlay and grid on the photo and aspect-ratio buttons in the sidebar.">
+            <figcaption>Crop &amp; straighten with aspect presets.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../assets/darkroom/export.jpg" width="1038" height="678" loading="lazy"
+                 alt="Darkroom export dialog with destination folder, filename template, JPEG or PNG format and a quality slider.">
+            <figcaption>Export — JPEG or PNG, filename templates, single photo or batch.</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>What you can do</h2>
+
+      <ul class="features">
+        <li>
+          <h3>Import from the card</h3>
+          <p>Copy straight off an SD card — photos are auto-filed by capture date.</p>
+        </li>
+        <li>
+          <h3>Organize a big library</h3>
+          <p>Browse by date or folder, star-rate, flag picks and rejects, add color labels, keywords and collections, then search across all of it.</p>
+        </li>
+        <li>
+          <h3>Edit RAW in real time</h3>
+          <p>Exposure, white balance, contrast, highlights &amp; shadows, color, tone curve, HSL, detail &amp; denoise, lens corrections, crop, and local masks.</p>
+        </li>
+        <li>
+          <h3>Cull with the keyboard</h3>
+          <p>A rating and flagging workflow built for moving through a shoot fast.</p>
+        </li>
+        <li>
+          <h3>Find duplicates</h3>
+          <p>Identical files or different shots of the same frame — reviewed, then cleared safely to the Trash.</p>
+        </li>
+        <li>
+          <h3>On-device AI</h3>
+          <p>Subject and scene detection, people and faces, automatic masking, and RAW denoise. Runs locally on Apple Silicon; nothing is uploaded.</p>
+        </li>
+        <li>
+          <h3>Non-destructive by design</h3>
+          <p>Edits live in the catalog. Your RAW file is never written to.</p>
+        </li>
+        <li>
+          <h3>Updates itself</h3>
+          <p>New versions are downloaded in the background and installed on restart — no re-downloading.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <h2>Download</h2>
+      <p class="section-intro">Free and open source. Grab the build for your machine and drag it into Applications.</p>
+
+      <div class="downloads" style="justify-content: flex-start; margin-top: 24px;">
+        <a class="btn btn-primary" id="dl2-mac-arm"
+           href="https://github.com/andrejvysny/darkroom/releases/download/v0.1.2/Darkroom_0.1.2_aarch64.dmg">
+          <span>macOS · Apple Silicon</span>
+          <span class="sub">M1–M4 · .dmg</span>
+        </a>
+        <a class="btn" id="dl2-mac-intel"
+           href="https://github.com/andrejvysny/darkroom/releases/download/v0.1.2/Darkroom_0.1.2_x64.dmg">
+          <span>macOS · Intel</span>
+          <span class="sub">x86-64 · .dmg</span>
+        </a>
+        <a class="btn" id="dl2-win"
+           href="https://github.com/andrejvysny/darkroom/releases/download/v0.1.2/Darkroom_0.1.2_x64-setup.exe">
+          <span>Windows · x64</span>
+          <span class="sub">NSIS installer · .exe</span>
+        </a>
+      </div>
+
+      <div class="callout">
+        macOS builds are signed with a Developer ID certificate and notarized by Apple from 0.1.1 on,
+        so they open with a normal double-click. The Windows installer is <strong>not code signed yet</strong> —
+        SmartScreen shows “Windows protected your PC”; choose <em>More info → Run anyway</em>.
+      </div>
+
+      <h2 style="margin-top: 40px; font-size: 1.15rem;">Requirements</h2>
+      <ul class="notes">
+        <li>macOS 12 (Monterey) or newer, Apple Silicon or Intel.</li>
+        <li>The Intel build ships without the AI features (subject/face detection, denoise) because of an
+          ONNX Runtime limitation on x86-64 macOS. Everything else works on both.</li>
+        <li>Source, checksums and older versions live on the
+          <a href="https://github.com/andrejvysny/darkroom/releases">releases page</a>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <h2>Fully offline</h2>
+      <p class="section-intro">
+        No account, no telemetry, no cloud services. Your photos, your catalog and your edits stay on your
+        machine — the app only talks to the network to check for its own updates.
+      </p>
+      <p class="section-intro" style="margin-top: 14px;">
+        Built with Tauri v2, Rust, React 19 and a wgpu/Metal develop pipeline.
+        <a href="https://github.com/andrejvysny/darkroom">Read the source on GitHub&nbsp;↗</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Andrej Vyšný</span>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/andrejvysny/darkroom">Source</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/andrejvysny/darkroom/issues">Report an issue</a>
+      <span aria-hidden="true">·</span>
+      <a href="../">More projects</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* Keep the download buttons pointed at the newest release.
+       The hrefs above are a working fallback if the API is unreachable or rate-limited. */
+    (function () {
+      var targets = [
+        { ids: ['dl-mac-arm', 'dl2-mac-arm'], re: /_aarch64\.dmg$/ },
+        { ids: ['dl-mac-intel', 'dl2-mac-intel'], re: /_x64\.dmg$/ },
+        { ids: ['dl-win', 'dl2-win'], re: /_x64-setup\.exe$/ }
+      ];
+
+      fetch('https://api.github.com/repos/andrejvysny/darkroom/releases/latest', {
+        headers: { Accept: 'application/vnd.github+json' }
+      })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (rel) {
+          var assets = rel.assets || [];
+          targets.forEach(function (t) {
+            var hit = assets.filter(function (a) { return t.re.test(a.name); })[0];
+            if (!hit) return;
+            t.ids.forEach(function (id) {
+              var el = document.getElementById(id);
+              if (el) el.href = hit.browser_download_url;
+            });
+          });
+
+          var tag = (rel.tag_name || '').replace(/^v/, '');
+          if (tag) document.getElementById('release-version').textContent = 'Version ' + tag;
+          if (rel.published_at) {
+            document.getElementById('release-date').textContent = ' · released ' +
+              new Date(rel.published_at).toLocaleDateString(undefined, {
+                year: 'numeric', month: 'short', day: 'numeric'
+              });
+          }
+        })
+        .catch(function () { /* fallback hrefs stay in place */ });
+    })();
+
+    /* Highlight the download that matches the visitor's OS. */
+    (function () {
+      var ua = navigator.userAgent;
+      if (!/Windows/.test(ua)) return;
+      ['dl-mac-arm', 'dl2-mac-arm'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.remove('btn-primary');
+      });
+      ['dl-win', 'dl2-win'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.add('btn-primary');
+      });
+    })();
+
+    /* Click a screenshot to view it full size. */
+    (function () {
+      var box = null;
+      function close() {
+        if (box) { box.remove(); box = null; }
+        document.removeEventListener('keydown', onKey);
+      }
+      function onKey(e) { if (e.key === 'Escape') close(); }
+      document.querySelectorAll('.shots img').forEach(function (img) {
+        img.addEventListener('click', function () {
+          close();
+          box = document.createElement('div');
+          box.className = 'lightbox';
+          var big = document.createElement('img');
+          big.src = img.src;
+          big.alt = img.alt;
+          box.appendChild(big);
+          box.addEventListener('click', close);
+          document.body.appendChild(box);
+          document.addEventListener('keydown', onKey);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
